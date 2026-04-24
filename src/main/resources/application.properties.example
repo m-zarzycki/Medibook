@@ -1,0 +1,7 @@
+spring.datasource.url=jdbc:postgresql://localhost:5432/medibook
+spring.datasource.username=
+spring.datasource.password=
+spring.jpa.hibernate.ddl-auto=update
+
+jwt.secret=
+jwt.expiration=86400000
